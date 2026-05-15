@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "701187716809",
+    "project_id": "manekelsa-ccff2",
+    "storage_bucket": "manekelsa-ccff2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:701187716809:android:48c914c3ebe9ec4391ff18",
+        "android_client_info": {
+          "package_name": "com.manekelsa.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdprz5HZ76pw9DIRdBzaEFLuFkEUZm8Hw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
